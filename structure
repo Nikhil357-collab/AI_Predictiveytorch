@@ -1,0 +1,14 @@
+predictive-maintenance-pytorch/
+│
+├── data/
+│   └── generate_data.py
+│
+├── model/
+│   └── lstm_model.py
+│
+├── train.py
+├── evaluate.py
+├── predict.py
+├── app.py
+├── requirements.txt
+└── README.md
